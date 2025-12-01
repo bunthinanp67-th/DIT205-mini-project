@@ -15,7 +15,7 @@ This project uses:
 
 2. Configure `.env` (see `.env.example`)
    ```
-   DATABASE_URL="mysql://USER:PASS@localhost:3306/myapp_db"
+   DATABASE_URL="mysql://USER:PASS@localhost:3306/dit205bymo"
    NEXTAUTH_SECRET="replace_with_random_secret"
    NEXTAUTH_URL="http://localhost:3000"
    ```

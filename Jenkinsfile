@@ -5,7 +5,7 @@ pipeline {
         // โหลดค่าจาก credentials / Jenkins env แล้ว map ให้ docker-compose ใช้
         // ห้ามใส่ password จริงลงใน repo
         FRONTEND_PORT      = credentials('FRONTEND_PORT')      ?: '3000'
-        MYSQL_DATABASE     = credentials('MYSQL_DATABASE')     ?: 'nextapp'
+        MYSQL_DATABASE     = credentials('MYSQL_DATABASE')     ?: 'dit205bymo'
         MYSQL_USER         = credentials('MYSQL_USER')         ?: 'nextapp'
         MYSQL_PASSWORD     = credentials('MYSQL_PASSWORD')     ?: 'example-password'
         MYSQL_ROOT_PASSWORD= credentials('MYSQL_ROOT_PASSWORD')?: 'example-root-password'

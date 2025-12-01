@@ -4,8 +4,8 @@
 
 /* Custom global styles here */
 body {
-    background-color: #1a0b2e;
-    color: #f5f3ff;
+    background-color: #0a0a0a;
+    color: #ffffff;
 }
 
 /* Smooth scroll */
@@ -19,14 +19,14 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-    background: #1a0b2e;
+    background: #0a0a0a;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #5b21b6;
+    background: #404040;
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #6d28d9;
+    background: #525252;
 }
