@@ -1,0 +1,39 @@
+# แก้ไข Database Credentials
+
+## วิธีที่ 1: ใช้ root โดยไม่มี password (ถ้า MySQL local ไม่มี password)
+
+แก้ไข `.env`:
+```
+DATABASE_URL="mysql://root@localhost:3306/dit205"
+```
+
+## วิธีที่ 2: ใช้ root พร้อม password ที่ถูกต้อง
+
+แก้ไข `.env`:
+```
+DATABASE_URL="mysql://root:YOUR_ACTUAL_PASSWORD@localhost:3306/dit205"
+```
+
+## วิธีที่ 3: สร้าง user ใหม่สำหรับ database
+
+ใน MySQL client รัน:
+```sql
+CREATE USER 'dit205_user'@'localhost' IDENTIFIED BY 'dit205_password';
+GRANT ALL PRIVILEGES ON dit205.* TO 'dit205_user'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+แล้วแก้ไข `.env`:
+```
+DATABASE_URL="mysql://dit205_user:dit205_password@localhost:3306/dit205"
+```
+
+## วิธีที่ 4: ใช้ user ที่มีอยู่แล้ว (nextapp)
+
+แก้ไข `.env`:
+```
+DATABASE_URL="mysql://nextapp:nextapp_password@localhost:3306/dit205"
+```
+
+**หมายเหตุ:** ต้องแน่ใจว่า user `nextapp` มีสิทธิ์เข้าถึง database `dit205`
+
